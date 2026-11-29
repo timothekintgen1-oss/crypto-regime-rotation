@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "mtpi": -1.0,
   "regime": "CASH",
-  "rotation": -0.4,
+  "rotation": -0.6,
   "majeur": "BTC",
   "trash": -1.0,
   "small_caps": false,
@@ -23,7 +23,7 @@
   "rot_states": {
     "DEGA (23..)": -1,
     "Sebastine (16 15)": -1,
-    "TrendChange (16 40)": 0,
+    "TrendChange (16 40)": -1,
     "Z-Score (27 18)": -1,
     "WonderTrend (def)": 1
   },
@@ -35,7 +35,7 @@
     "Kalman Hull (3..)": -1
   },
   "new_bars": {
-    "2D": false,
+    "2D": true,
     "3D": false,
     "W": false
   },

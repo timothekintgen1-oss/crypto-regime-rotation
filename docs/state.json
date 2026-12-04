@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "mtpi": -1.0,
   "regime": "CASH",
-  "rotation": -0.6,
-  "majeur": "BTC",
+  "rotation": 0.4,
+  "majeur": "ETH",
   "trash": -1.0,
   "small_caps": false,
   "trash_pct": 0.0,
@@ -21,10 +21,10 @@
     "DEGA (21..)": -1
   },
   "rot_states": {
-    "DEGA (23..)": -1,
+    "DEGA (23..)": 1,
     "Sebastine (16 15)": -1,
-    "TrendChange (16 40)": -1,
-    "Z-Score (27 18)": -1,
+    "TrendChange (16 40)": 0,
+    "Z-Score (27 18)": 1,
     "WonderTrend (def)": 1
   },
   "trash_states": {

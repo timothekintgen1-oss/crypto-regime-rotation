@@ -1,10 +1,30 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "threshold": 4,
   "selected": [
+    "AAVE",
     "SUI"
   ],
   "tokens": [
+    {
+      "ticker": "AAVE",
+      "filters": {
+        "mcap": 1,
+        "beta": 1,
+        "vs_btc": 1,
+        "vs_eth": 1,
+        "usd": 0
+      },
+      "score": 4,
+      "mcap": 1367577470.0,
+      "beta": 1.15,
+      "tpi": {
+        "vs_btc": 1.0,
+        "vs_eth": 1.0,
+        "usd": -1.0
+      },
+      "price": 88.54
+    },
     {
       "ticker": "SUI",
       "filters": {
@@ -15,14 +35,14 @@
         "usd": 0
       },
       "score": 4,
-      "mcap": 2486218095.0,
+      "mcap": 2349881802.0,
       "beta": 1.27,
       "tpi": {
         "vs_btc": 0.4,
         "vs_eth": 0.4,
         "usd": -1.0
       },
-      "price": 0.5987
+      "price": 0.5651
     },
     {
       "ticker": "TON",
@@ -34,7 +54,7 @@
         "usd": 0
       },
       "score": 3,
-      "mcap": 2191521222.0,
+      "mcap": 2218280427.0,
       "beta": 1.04,
       "tpi": {
         "vs_btc": 1.0,
@@ -42,25 +62,6 @@
         "usd": -0.8
       },
       "price": 1.6
-    },
-    {
-      "ticker": "TAO",
-      "filters": {
-        "mcap": 1,
-        "beta": 1,
-        "vs_btc": 1,
-        "vs_eth": 0,
-        "usd": 0
-      },
-      "score": 3,
-      "mcap": 1755889817.0,
-      "beta": 1.23,
-      "tpi": {
-        "vs_btc": 0.4,
-        "vs_eth": -0.4,
-        "usd": -1.0
-      },
-      "price": 150.0
     },
     {
       "ticker": "RENDER",
@@ -72,14 +73,33 @@
         "usd": 0
       },
       "score": 3,
-      "mcap": 616832931.0,
-      "beta": 1.07,
+      "mcap": 582155120.0,
+      "beta": 1.06,
       "tpi": {
-        "vs_btc": 0.4,
-        "vs_eth": 1.0,
+        "vs_btc": 0.8,
+        "vs_eth": 0.4,
         "usd": -1.0
       },
-      "price": 1.109
+      "price": 1.046
+    },
+    {
+      "ticker": "TAO",
+      "filters": {
+        "mcap": 1,
+        "beta": 1,
+        "vs_btc": 1,
+        "vs_eth": 0,
+        "usd": 0
+      },
+      "score": 3,
+      "mcap": 1653594342.0,
+      "beta": 1.22,
+      "tpi": {
+        "vs_btc": 0.4,
+        "vs_eth": -0.8,
+        "usd": -1.0
+      },
+      "price": 140.8
     },
     {
       "ticker": "ADA",
@@ -91,52 +111,14 @@
         "usd": 0
       },
       "score": 3,
-      "mcap": 4832759567.0,
+      "mcap": 4624874017.0,
       "beta": 1.17,
       "tpi": {
         "vs_btc": 0.4,
         "vs_eth": 0.4,
         "usd": -1.0
       },
-      "price": 0.1289
-    },
-    {
-      "ticker": "XRP",
-      "filters": {
-        "mcap": 0,
-        "beta": 1,
-        "vs_btc": 1,
-        "vs_eth": 1,
-        "usd": 0
-      },
-      "score": 3,
-      "mcap": 51410601564.0,
-      "beta": 1.2,
-      "tpi": {
-        "vs_btc": 0.2,
-        "vs_eth": 0.4,
-        "usd": -1.0
-      },
-      "price": 0.8081
-    },
-    {
-      "ticker": "AAVE",
-      "filters": {
-        "mcap": 1,
-        "beta": 1,
-        "vs_btc": 0,
-        "vs_eth": 1,
-        "usd": 0
-      },
-      "score": 3,
-      "mcap": 1454016509.0,
-      "beta": 1.15,
-      "tpi": {
-        "vs_btc": 0.0,
-        "vs_eth": 0.6,
-        "usd": -1.0
-      },
-      "price": 94.41
+      "price": 0.123
     },
     {
       "ticker": "LINK",
@@ -148,14 +130,14 @@
         "usd": 0
       },
       "score": 2,
-      "mcap": 5673510681.0,
-      "beta": 1.04,
+      "mcap": 5321150663.0,
+      "beta": 1.05,
       "tpi": {
         "vs_btc": 1.0,
-        "vs_eth": 0.6,
+        "vs_eth": 0.2,
         "usd": -1.0
       },
-      "price": 7.392
+      "price": 6.944
     },
     {
       "ticker": "BNB",
@@ -167,33 +149,14 @@
         "usd": 0
       },
       "score": 2,
-      "mcap": 59047623150.0,
+      "mcap": 57268333317.0,
       "beta": 0.91,
       "tpi": {
         "vs_btc": 1.0,
         "vs_eth": 0.2,
         "usd": -1.0
       },
-      "price": 449.92
-    },
-    {
-      "ticker": "NEAR",
-      "filters": {
-        "mcap": 0,
-        "beta": 0,
-        "vs_btc": 1,
-        "vs_eth": 1,
-        "usd": 0
-      },
-      "score": 2,
-      "mcap": 3585813178.0,
-      "beta": 1.02,
-      "tpi": {
-        "vs_btc": 0.6,
-        "vs_eth": 1.0,
-        "usd": -1.0
-      },
-      "price": 2.737
+      "price": 435.24
     },
     {
       "ticker": "HYPE",
@@ -205,14 +168,52 @@
         "usd": 0
       },
       "score": 2,
-      "mcap": 15110278892.0,
-      "beta": 0.9,
+      "mcap": 13751227845.0,
+      "beta": 0.91,
       "tpi": {
-        "vs_btc": 0.6,
+        "vs_btc": 1.0,
         "vs_eth": 1.0,
         "usd": -1.0
       },
-      "price": 63.728
+      "price": 57.844
+    },
+    {
+      "ticker": "XRP",
+      "filters": {
+        "mcap": 0,
+        "beta": 1,
+        "vs_btc": 1,
+        "vs_eth": 0,
+        "usd": 0
+      },
+      "score": 2,
+      "mcap": 48628282188.0,
+      "beta": 1.2,
+      "tpi": {
+        "vs_btc": 0.8,
+        "vs_eth": 0.0,
+        "usd": -1.0
+      },
+      "price": 0.7632
+    },
+    {
+      "ticker": "NEAR",
+      "filters": {
+        "mcap": 0,
+        "beta": 0,
+        "vs_btc": 1,
+        "vs_eth": 1,
+        "usd": 0
+      },
+      "score": 2,
+      "mcap": 3332844684.0,
+      "beta": 1.03,
+      "tpi": {
+        "vs_btc": 0.6,
+        "vs_eth": 0.6,
+        "usd": -1.0
+      },
+      "price": 2.539
     },
     {
       "ticker": "SOL",
@@ -224,14 +225,14 @@
         "usd": 0
       },
       "score": 2,
-      "mcap": 35830213866.0,
+      "mcap": 33394431173.0,
       "beta": 1.12,
       "tpi": {
         "vs_btc": 0.4,
-        "vs_eth": -0.4,
+        "vs_eth": -0.8,
         "usd": -1.0
       },
-      "price": 60.43
+      "price": 56.17
     },
     {
       "ticker": "AVAX",
@@ -243,14 +244,14 @@
         "usd": 0
       },
       "score": 2,
-      "mcap": 2559854179.0,
+      "mcap": 2481230301.0,
       "beta": 1.09,
       "tpi": {
         "vs_btc": 0.4,
         "vs_eth": 1.0,
         "usd": -1.0
       },
-      "price": 5.738
+      "price": 5.553
     },
     {
       "ticker": "UNI",
@@ -262,14 +263,14 @@
         "usd": 0
       },
       "score": 2,
-      "mcap": 2360369947.0,
+      "mcap": 2251064337.0,
       "beta": 1.23,
       "tpi": {
         "vs_btc": -0.8,
-        "vs_eth": -0.4,
+        "vs_eth": -0.8,
         "usd": -1.0
       },
-      "price": 3.897
+      "price": 3.705
     },
     {
       "ticker": "FET",
@@ -281,14 +282,14 @@
         "usd": 0
       },
       "score": 2,
-      "mcap": 212096966.0,
+      "mcap": 198115432.0,
       "beta": 1.24,
       "tpi": {
         "vs_btc": -1.0,
         "vs_eth": -1.0,
         "usd": -1.0
       },
-      "price": 0.0916
+      "price": 0.0854
     },
     {
       "ticker": "AERO",
@@ -300,14 +301,14 @@
         "usd": 0
       },
       "score": 2,
-      "mcap": 66691829.0,
-      "beta": 1.28,
+      "mcap": 55270718.0,
+      "beta": 1.25,
       "tpi": {
         "vs_btc": -1.0,
         "vs_eth": -1.0,
         "usd": -1.0
       },
-      "price": 0.3225
+      "price": 0.327
     },
     {
       "ticker": "DOGE",
@@ -319,14 +320,14 @@
         "usd": 0
       },
       "score": 1,
-      "mcap": 7605469361.0,
+      "mcap": 7258764837.0,
       "beta": 1.07,
       "tpi": {
         "vs_btc": 0.6,
         "vs_eth": -0.6,
         "usd": -1.0
       },
-      "price": 0.04854
+      "price": 0.04622
     },
     {
       "ticker": "ONDO",
@@ -338,14 +339,14 @@
         "usd": 0
       },
       "score": 1,
-      "mcap": 1115012310.0,
+      "mcap": 1034201261.0,
       "beta": 1.07,
       "tpi": {
         "vs_btc": -1.0,
         "vs_eth": -1.0,
         "usd": -1.0
       },
-      "price": 0.2293
+      "price": 0.2124
     }
   ]
 }

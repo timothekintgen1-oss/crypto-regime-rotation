@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "mtpi": -1.0,
   "regime": "CASH",
   "rotation": 1.0,
   "majeur": "ETH",
-  "trash": -0.6,
+  "trash": 0.2,
   "small_caps": false,
   "trash_pct": 0.0,
   "alloc": "CASH · stablecoins",
@@ -29,14 +29,14 @@
   },
   "trash_states": {
     "DFT (14 14)": -1,
-    "EWO (7 26)": -1,
-    "MTF-EMA (12 13)": -1,
+    "EWO (7 26)": 1,
+    "MTF-EMA (12 13)": 1,
     "Trend Strength (21)": 1,
     "Kalman Hull (3..)": -1
   },
   "new_bars": {
-    "2D": true,
-    "3D": false,
+    "2D": false,
+    "3D": true,
     "W": false
   },
   "exposure": {
